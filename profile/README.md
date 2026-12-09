@@ -88,11 +88,15 @@ irm https://sesori.com/install.ps1 | iex
 
 Prefer npm or bun? `npx @sesori/bridge` or `bunx @sesori/bridge` installs the same thing.
 
+Rather skip the terminal? [Sesori Desktop](https://sesori.com/desktop/) for macOS and Linux bundles the Bridge, runs it from your menu bar or system tray, and shows your sessions on the computer too.
+
 ### 3. Run it and sign in
 
 ```bash
 sesori-bridge
 ```
+
+Using Sesori Desktop? Skip this step: open it and sign in from its window instead.
 
 Sign in with the same account in the app and in the Bridge. They pair automatically over the encrypted relay, even on different networks. The Bridge is a foreground process — leave it running, because your phone can only reach your machine while it is up.
 
@@ -128,10 +132,10 @@ Each agent exposes its own models, sub-agents, slash commands, modes, and permis
 
 | | macOS | Linux | Windows | iOS | Android |
 |---|:-:|:-:|:-:|:-:|:-:|
-| **Sesori app** | 🛠️ | 🛠️ | — | ✅ | ✅ |
+| **Sesori app** (Desktop on macOS/Linux) | ✅ | ✅ | 🛠️ | ✅ | ✅ |
 | **Sesori Bridge** | ✅ | ✅ | ✅ | — | — |
 
-✅ available now · 🛠️ in development ([get notified](https://sesori.com/early-access))
+✅ available now · 🛠️ coming soon. On macOS and Linux, [Sesori Desktop](https://sesori.com/desktop/) bundles the Bridge.
 
 ---
 
