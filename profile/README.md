@@ -96,6 +96,8 @@ Rather skip the terminal? [Sesori Desktop](https://sesori.com/desktop/) for macO
 sesori-bridge
 ```
 
+Using Sesori Desktop? Skip this step: open it and sign in from its window instead.
+
 Sign in with the same account in the app and in the Bridge. They pair automatically over the encrypted relay, even on different networks. The Bridge is a foreground process — leave it running, because your phone can only reach your machine while it is up.
 
 Then, in the app, open **Settings → Harnesses**. Agents already on your machine are detected. For the ones marked ✅ below, tap **Install runtime** and Sesori fetches a copy for you; install the rest yourself. Open a project, tap **New session**, pick a **Coding tool**, and go.
@@ -130,7 +132,7 @@ Each agent exposes its own models, sub-agents, slash commands, modes, and permis
 
 | | macOS | Linux | Windows | iOS | Android |
 |---|:-:|:-:|:-:|:-:|:-:|
-| **Sesori app** | ✅ | ✅ | 🛠️ | ✅ | ✅ |
+| **Sesori app** (Desktop on macOS/Linux) | ✅ | ✅ | 🛠️ | ✅ | ✅ |
 | **Sesori Bridge** | ✅ | ✅ | ✅ | — | — |
 
 ✅ available now · 🛠️ coming soon. On macOS and Linux, [Sesori Desktop](https://sesori.com/desktop/) bundles the Bridge.
