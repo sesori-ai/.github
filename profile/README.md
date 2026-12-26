@@ -115,8 +115,8 @@ Full walkthrough → **[docs.sesori.com/get-started/quickstart](https://docs.ses
 | [OpenCode](https://opencode.ai) | ✅ | Bridge-managed server; can also attach to your running `opencode web` |
 | [Cursor](https://cursor.com/docs/cli/overview) | ✅ macOS, Linux | Windows: use your own install |
 | [GitHub Copilot CLI](https://github.com/github/copilot-cli) (GitHub) | ✅ | Needs an eligible Copilot account |
-| [Antigravity](https://antigravity.google/) (Google) | – | Google's coding agent, signed in with your Google account |
-| [Grok Build](https://docs.x.ai/build/overview) (xAI) | – | Text prompts only for now, no image attachments |
+| [Antigravity](https://antigravity.google/) (Google) | ✅ | Google's coding agent, signed in with your Google account |
+| [Grok Build](https://docs.x.ai/build/overview) (xAI) | – | Install it yourself and sign in with `grok login` |
 | [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness) (DeepSeek) | ✅ | Through Sesori's open-source [ACP adapter](https://github.com/sesori-ai/sesori-deepseek-acp) |
 | [Hermes Agent](https://hermes-agent.nousresearch.com/) (Nous Research) | – | |
 | [Pi](https://pi.dev) | ✅ | |
