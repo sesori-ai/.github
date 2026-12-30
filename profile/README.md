@@ -65,6 +65,7 @@
 - **Plan recurring work.** The Calendar shows what runs in the next two weeks.
 - **Let work continue after a limit.** When your AI plan's usage limit resets, Sesori and its agents carry on by themselves.
 - **Switch AI tools without starting over.** Move an agent to another tool and it keeps its work list, duties and skills.
+- **Connect your other tools.** Add an MCP server once, and all your agents can use it, whichever AI tool they run on.
 - **Keep things apart.** Separate profiles each have their own Sesori, agents and Inbox.
 - **Get pinged when it matters.** You choose which priorities reach your phone.
 
