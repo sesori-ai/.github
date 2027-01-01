@@ -60,7 +60,7 @@
 ## What you can do
 
 - **Talk to one chat.** Ask Sesori by text or voice, and attach files and screenshots. It decides which agent does the work.
-- **Answer from anywhere.** Your Inbox shows question pages and To-dos in one list, newest first. Mark a To-do Done, Reject it, send it back to Refine, or have Sesori remind you later.
+- **Answer from anywhere.** Your Inbox shows question pages and To-dos in one list, newest first, with approvals pinned on top. Mark a To-do Done, Reject it, send it back to Refine, or have Sesori remind you later.
 - **See what every agent is doing.** Open an agent for its work list, duties, pull requests and skills. Stop, pause or resume it yourself.
 - **Plan recurring work.** The Calendar shows what runs in the next two weeks.
 - **Let work continue after a limit.** When your AI plan's usage limit resets, Sesori and its agents carry on by themselves.
